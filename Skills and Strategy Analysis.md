@@ -60,6 +60,7 @@ The four Ansoff Matrix strategies are:
 | Existing products | Market Penetration - Medium | Market Development - Medium |
 | New products | Product Development - Selected (New advanced solar heating system for existing customers) | Diversification - Low |
 
+
 **Rationale**
 
 
