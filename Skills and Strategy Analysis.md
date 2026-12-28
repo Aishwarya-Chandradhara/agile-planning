@@ -52,7 +52,9 @@ The four Ansoff Matrix strategies are:
 | Diversification | New products in new markets | Low |
 
 **Recommended Strategy: Product Development**
-Ansoff Matrix – Solar-R-Us
+
+
+***Ansoff Matrix – Solar-R-Us***
 | | Existing markets | New markets |
 | --- | --- | --- |
 | Existing products | Market Penetration - Medium | Market Development - Medium |
